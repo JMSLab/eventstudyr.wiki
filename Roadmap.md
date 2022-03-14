@@ -5,6 +5,20 @@
 - Write project Wiki to detail our workflow. 
 - Update design document to include estimation of a static model.
 
+## Workflow
+
+### Functions
+
+1. Create a function using `usethis::use_r("functionName")`
+2. Add `if` statements that perform checks on the functions' arguments such as its type and range of values
+3. Use `devtools::load_all()` (windows shortcul `Ctrl + Shift + L` to informally test drive the function
+4. Write documentation for the function using the language from the [Design Document](https://github.com/JMSLab/eventstudyr/tree/1d620fdb57874b1eb1cc164ab5f933833f86ac66/issue1). Create a working example if the function is going to be user facing (this will also help you to run informal tests more quickly).
+5. Recompile function documentation by going to the "Build" pane, clicking "More", and then "Document" (`Ctrl + Shift + D`) on Windows to make sure the documentation is up to date
+6. Run `usethis::use_test("functionName")` (should use the same functionName as in step 1). Add tests.
+7. Run the tests by going to the "Build" pane, clicking "More", and then "Test Package" (`Ctrl + Shift + T`) on Windows to make sure that all of the tests are passing, addressing any warnings and errors.
+8. Run "Check" (windows shortcut `Ctrl + Shift + E`) and address any notes, errors, or warnings.
+9. Commit changes. 
+
 ## Someday
 
 ### Code
