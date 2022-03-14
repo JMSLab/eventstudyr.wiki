@@ -7,8 +7,6 @@
 
 ## Workflow
 
-### Functions
-
 1. Create a function using `usethis::use_r("functionName")`
 2. Add `if` statements that perform checks on the functions' arguments such as its type and range of values
 3. Use `devtools::load_all()` (windows shortcul `Ctrl + Shift + L` to informally test drive the function
