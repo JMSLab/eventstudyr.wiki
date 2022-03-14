@@ -17,6 +17,7 @@
 8. Run "Check" (`Ctrl + Shift + E` on Windows) and address any notes, errors, or warnings
 9. Commit changes 
 10. Push your code **if it is passing all tests**
+11. Check [Actions](https://github.com/JMSLab/eventstudyr/actions) to verify that all tests passed. Address any warnings/errors
 
 ## Someday
 
