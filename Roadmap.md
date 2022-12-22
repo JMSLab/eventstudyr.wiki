@@ -2,7 +2,6 @@
 
 ### Documentation
 
-- Write project Wiki to detail our workflow. 
 - Update design document to include estimation of a static model.
 
 ### Before going live
