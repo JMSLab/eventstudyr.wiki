@@ -5,6 +5,9 @@
 - Write project Wiki to detail our workflow. 
 - Update design document to include estimation of a static model.
 
+### Before going live
+- Update actions workflow to @v2 and [debug issues](https://github.com/JMSLab/eventstudyr/pull/12#issuecomment-1362024237)
+
 ## Someday
 
 ### Code
