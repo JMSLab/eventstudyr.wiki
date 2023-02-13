@@ -14,4 +14,6 @@
 ### Code
 
 - Consider allowing alternatives to `estimatr` package, such as `fixest`
+- Consider checking and displaying our [code coverage](https://github.com/JMSLab/eventstudyr/issues/15)
+- Consider using [renv](https://rstudio.github.io/renv/articles/renv.html) for [managing and shipping](https://github.com/JMSLab/eventstudyr/issues/14) the R packages used in `eventstudyr`
 
