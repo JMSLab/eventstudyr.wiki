@@ -9,7 +9,8 @@
 - Consider requiring [R>=3.5.0](https://github.com/JMSLab/eventstudyr/pull/12#issuecomment-1333959270)
 - Add [authors/maintainers](https://github.com/JMSLab/eventstudyr/pull/18#discussion_r1099254621)
 - Consider requiring [roxygen2>=7.2.3](https://github.com/JMSLab/eventstudyr/pull/18#issuecomment-1428311265)
-- All functions must document their return value per [here](https://r-pkgs.org/man.html#return-value) for CRAN submission
+- Open [R Packages](https://r-pkgs.org/) and search for "Submitting to CRAN" and go through all results to confirm we have addressed all CRAN submission prerequisites
+- Read the [chapter](https://r-pkgs.org/release.html) on Releasing to CRAN
 
 ## Someday
 
