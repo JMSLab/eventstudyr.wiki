@@ -1,8 +1,5 @@
 ## Short term
 
-### Documentation
-
-- Update design document to include estimation of a static model.
 
 ### Before going live
 - Update actions workflow to @v2 and [debug issues](https://github.com/JMSLab/eventstudyr/pull/12#issuecomment-1362024237)
@@ -13,6 +10,11 @@
 - Read the [chapter](https://r-pkgs.org/release.html) on Releasing to CRAN
 
 ## Someday
+
+
+### Documentation
+
+- Update design document to include estimation of a static model.
 
 ### Methods
 - How to define smoothest path with [multiple normalizations](https://github.com/JMSLab/eventstudyr/pull/18#discussion_r1101916720)
