@@ -9,6 +9,7 @@
 
 ### After going live
 - Update actions workflow to @v2 and [debug issues](https://github.com/JMSLab/eventstudyr/pull/12#issuecomment-1362024237)
+- Re-check [comparison of SEs to `xtevent`](https://github.com/JMSLab/eventstudyr/issues/19#issuecomment-1434579751)
 
 ## Someday
 
