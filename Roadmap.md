@@ -26,4 +26,6 @@
 - Consider allowing alternatives to `estimatr` package, such as `fixest`
 - Consider checking and displaying our [code coverage](https://github.com/JMSLab/eventstudyr/issues/15)
 - Consider using [renv](https://rstudio.github.io/renv/articles/renv.html) for [managing and shipping](https://github.com/JMSLab/eventstudyr/issues/14) the R packages used in `eventstudyr`
+- Consider updating the output of `EventStudy` to avoid positional references [everywhere](https://github.com/JMSLab/eventstudyr/issues/17#issuecomment-1460897417)
+- Consider renaming the function `PreparePlottingData()` to something that better describes its functionality. It prepares the event-time labels, so perhaps the name `PrepareEventTimeLabels()`
 
