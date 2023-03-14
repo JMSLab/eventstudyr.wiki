@@ -33,6 +33,7 @@
 - Consider using [renv](https://rstudio.github.io/renv/articles/renv.html) for [managing and shipping](https://github.com/JMSLab/eventstudyr/issues/14) the R packages used in `eventstudyr`
 - Consider updating the output of `EventStudy` to avoid positional references [everywhere](https://github.com/JMSLab/eventstudyr/issues/17#issuecomment-1460897417)
 - Consider renaming the function `PreparePlottingData()` to something that better describes its functionality. It prepares the event-time labels, so perhaps the name `PrepareEventTimeLabels()`
+- Consider the [lifecycle](https://lifecycle.r-lib.org/) package for if/when we release newer versions of our exported functions
 
 ### Resources
 - Create a website for the package using the `R` package [pkgdown](https://pkgdown.r-lib.org/articles/pkgdown.html) since it says "you'll get a decent website without any additional work" and you can "get a basic website up and running in just a couple of minutes"
