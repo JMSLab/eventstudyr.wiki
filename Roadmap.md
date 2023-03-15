@@ -14,6 +14,7 @@
 - Improve handling of static models in `EventStudy()`. See [this thread](https://github.com/JMSLab/eventstudyr/commit/d7cfd01e6d1dc43a2b8344f54bd10d632b3402e5#r103755730).
 - Make `EventStudyPlot()` work for static models.
 - Consider making `PrepareModelFormula()` return a string, and transforming that string into a formula before estimation. See [this thread](https://github.com/JMSLab/eventstudyr/commit/e11ad65da7201ad95d13f0f9deb4b69686588599#r101820782).
+- Make `GetFirstDifferences()`, `PrepareLags()`, and `PrepareLeads()` robust to missing values of timevar. See [here](https://github.com/JMSLab/eventstudyr/pull/24#discussion_r1135987509).
 
 ## Someday
 
