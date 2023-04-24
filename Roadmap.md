@@ -1,11 +1,6 @@
 ## Short term
 
-### Before going to CRAN
 - Consider requiring [roxygen2>=7.2.3](https://github.com/JMSLab/eventstudyr/pull/18#issuecomment-1428311265)
-- Open [R Packages](https://r-pkgs.org/) and search for "Submitting to CRAN" and go through all results to confirm we have addressed all CRAN submission prerequisites
-- Read the [chapter](https://r-pkgs.org/release.html) on Releasing to CRAN
-
-### After going live
 - Re-check [comparison of SEs to `xtevent`](https://github.com/JMSLab/eventstudyr/issues/19#issuecomment-1434579751)
 - Re-check behavior of EventStudy when only one unit has enough time-periods to estimate all event study coefficients. See [here](https://github.com/JMSLab/eventstudyr/commit/29b3cf1bc824a88432103eceacae917a62cef513#r104049685).
 - Improve handling of static models in `EventStudy()`. See [this thread](https://github.com/JMSLab/eventstudyr/commit/d7cfd01e6d1dc43a2b8344f54bd10d632b3402e5#r103755730).
