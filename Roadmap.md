@@ -31,3 +31,5 @@
 ### Resources
 - Create a website for the package using the `R` package [pkgdown](https://pkgdown.r-lib.org/articles/pkgdown.html) since it says "you'll get a decent website without any additional work" and you can "get a basic website up and running in just a couple of minutes"
 
+### Submit to Journals
+- [The R Journal](https://journal.r-project.org/)
