@@ -33,3 +33,5 @@
 
 ### Submit to Journals
 - [The R Journal](https://journal.r-project.org/)
+- [Journal of Statistical Software](http://jstatsoft.org/)
+- [Journal of Open Source Software](https://joss.theoj.org/)
