@@ -1,7 +1,7 @@
 ## Short term
 
 - Review functioning of package with static models and make `EventStudyPlot()` work with them.
-- Create functions to check status of the panel (including tests) to replace [this code](https://github.com/JMSLab/eventstudyr/blob/51ce2dc04dd84975508577f82ecfebfd62c4eb15/R/EventStudy.R#L165-L195). See related comment [here](https://github.com/JMSLab/eventstudyr/issues/31#issuecomment-1532066993).
+- Create an independent function to check status of the panel (including unit tests) to replace [this code](https://github.com/JMSLab/eventstudyr/blob/51ce2dc04dd84975508577f82ecfebfd62c4eb15/R/EventStudy.R#L165-L195) in `EventStudy`. See related comment [here](https://github.com/JMSLab/eventstudyr/issues/31#issuecomment-1532066993).
 - Clean up `EventStudyOLS` and `EventStudyFHS`. In each `if` we currently declare the entire estimation, whereas it'd be more efficient to go over ifs on top of the script and declare estimation once at the bottom. See related comment [here](https://github.com/JMSLab/eventstudyr/issues/31#issuecomment-1532066993).
 - Re-check [comparison of SEs to `xtevent`](https://github.com/JMSLab/eventstudyr/issues/19#issuecomment-1434579751)
 - Re-check behavior of EventStudy when only one unit has enough time-periods to estimate all event study coefficients. See [here](https://github.com/JMSLab/eventstudyr/commit/29b3cf1bc824a88432103eceacae917a62cef513#r104049685).
