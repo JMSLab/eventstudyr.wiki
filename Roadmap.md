@@ -19,6 +19,7 @@
 
 ### Code
 
+- Allow arbitrary types for the time variable in the panel dataset by creating a masked time variable that consists of increasing integer values. For more context, see discussion [here](https://github.com/JMSLab/eventstudyr/pull/38#discussion_r1194150997).
 - Add a function to produce a latex table or show in an example how to use existing packages to do so.
 - Consider allowing alternatives to `estimatr` package, such as `fixest`
 - Consider checking and displaying our [code coverage](https://github.com/JMSLab/eventstudyr/issues/15)
