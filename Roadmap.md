@@ -9,10 +9,6 @@
 
 ## Someday
 
-### Documentation
-
-- Update design document to include estimation of a static model.
-
 ### Methods
 
 - How to define smoothest path with [multiple normalizations](https://github.com/JMSLab/eventstudyr/pull/18#discussion_r1101916720)
